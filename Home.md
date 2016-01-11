@@ -1,0 +1,1 @@
+This is to just display some simple javaScript syntax!
